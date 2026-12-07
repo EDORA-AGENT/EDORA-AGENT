@@ -1,10 +1,11 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=200&section=header&text=XIAO%20LOUIE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CYBER%20SECURITY%20%E2%80%A2%20C%2FC%2B%2B%20%E2%80%A2%20CREATOR&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:06b6d4&height=200&section=header&text=XIAO%20LOUIE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=CYBER%20SECURITY%20%E2%80%A2%20C%2FC%2B%2B%20%E2%80%A2%20SAKURA&descAlignY=58&descSize=18" width="100%"/>
 
 # 👋 Hey, I'm **Xiao Louie**
 
-### 🐧 Cyber Security • 💻 C/C++ Developer • 🚀 Creator
+### 🔐 Cyber Security • 💻 C/C++ Developer • 🌸 Sakura Enjoyer
 
 <a href="https://github.com/EDORA-AGENT">
 <img src="https://img.shields.io/badge/GitHub-EDORA--AGENT-111827?style=for-the-badge&logo=github&logoColor=white"/>
@@ -31,7 +32,7 @@
 
 ## ⌨️ `Initializing Xiao Louie...`
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=Cyber+Security+Enthusiast;C%2FC%2B%2B+Developer;Competitive+Programming;Linux+%26+Systems;CTF+%40+Hack+The+Box;Pok%C3%A9mon+%2B+Anime+Enjoyer;Building+%E2%80%A2+Learning+%E2%80%A2+Exploring" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=EC4899&center=true&vCenter=true&width=700&lines=Cyber+Security+Enthusiast;C%2FC%2B%2B+Developer;Competitive+Programming;Linux+%26+Systems;CTF+%40+Hack+The+Box;Cardcaptor+Sakura+Enjoyer;Building+%E2%80%A2+Learning+%E2%80%A2+Exploring" alt="Typing SVG"/>
 
 </div>
 
@@ -54,17 +55,19 @@ I'm **Xiao Louie**, a developer & creator interested in **Cyber Security, C/C++,
 │  🏆 Competitive       → Codeforces / LKOJ    │
 │  🚀 Current project   → Drone Project        │
 │  🎨 Hobby             → Anime & Creativity   │
+│  🌸 Favorite          → Sakura Kinomoto      │
 └──────────────────────────────────────────────┘
 ```
 
 ### ⚡ Current Status
 
-* 🔭 Working on **A Drone Project**
-* 🌱 Learning **C/C++, Java, JavaScript, Rust, Go, C# & more**
-* 💬 Ask me about **C/C++**
-* 🎯 Exploring **Cyber Security, CTF & Systems**
-* 🐧 Linux enthusiast
-* ⚡ Fun fact: **I love anime =)**
+- 🔭 Working on **A Drone Project**
+- 🌱 Learning **C/C++, Java, JavaScript, Rust, Go, C# & more**
+- 💬 Ask me about **C/C++**
+- 🎯 Exploring **Cyber Security, CTF & Systems**
+- 🐧 Linux enthusiast
+- 🌸 Enjoying **Cardcaptor Sakura**
+- ⚡ Fun fact: **I love anime =)**
 
 ---
 
@@ -84,8 +87,9 @@ xiao@edora ~ $ cat interests.txt
 [+] Competitive Programming
 [+] Linux
 [+] AI / Computer Vision
-[+] Pokémon
+[+] Cardcaptor Sakura
 [+] Anime
+[+] Sakura Kinomoto
 
 xiao@edora ~ $ ./life
 
@@ -108,7 +112,7 @@ MISSION: KEEP LEARNING
 <br>
 
 💙 <b>Visual Studio Code</b>
-  •  
+•
 🟦 <b>Code::Blocks</b>
 
 <br><br>
@@ -257,8 +261,9 @@ width="100%"/>
 
 ---
 
-
 ## 📊 GitHub Analytics
+
+<div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=EDORA-AGENT&hide_border=true&theme=tokyonight"
 alt="GitHub Streak"/>
@@ -267,53 +272,48 @@ alt="GitHub Streak"/>
 
 ---
 
-## 🌿 Pokémon Corner
+## 🌸 Sakura Corner
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/home/908.png"
+<!-- Replace this URL with your Sakura image URL -->
+<img src="https://i.pinimg.com/736x/91/8f/9b/918f9b203146872371b3cd207ed73698.jpg"
 width="230"
-alt="Meowscarada"/>
+alt="Sakura Kinomoto"/>
 
-### 🌿 **Meowscarada**
+### 🌸 **Sakura Kinomoto**
 
-**💚 My Favorite Pokémon**
+**💗 My Favorite Character**
 
-> *A little bit of code, a little bit of chaos, and a lot of Meowscarada.*
+> A little bit of code, a little bit of magic, and a lot of Sakura.
 
-</div>
+<br>
 
----
-
-## 🌸 Liko
-
-<div align="center">
-
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRay_UKgF5ysHbccLOoGd8Ba8KirY13snw_3dXN0GVGugoDfizjvLki1I&s=10"
-width="220"
-alt="Liko"/>
-
-### 💜 **Liko**
-
-> *Pokémon Horizons — one of my favorite characters.*
+**Cardcaptor Sakura — My Favorite Anime**
 
 </div>
 
 ---
 
-## 🎬 Favorite Film
+## 🌸 Favorite Anime
+
+<div align="center">
+  
+<img src="https://i.pinimg.com/736x/b6/89/ef/b689efeafe1205215a4fd61444b5aded.jpg"
+width="230"
+alt="Sakura Kinomoto"/>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/🎬%20Favorite%20Film-Pokémon-FFCB05?style=for-the-badge&logo=pokemon&logoColor=3B4CCA"/>
+<img src="https://img.shields.io/badge/🌸%20Favorite%20Anime-Cardcaptor%20Sakura-EC4899?style=for-the-badge"/>
 
 <br><br>
 
-### ⚡ **Pokémon**
+### 💗 **Cardcaptor Sakura**
 
-**Pokémon Horizons** • **Pokémon Movies** • **Pokémon Universe**
+**Sakura Kinomoto** • **Cardcaptor Sakura** • **Magic & Memories**
 
-> *Gotta code 'em all!* ⚡
+> Every card has a story, every memory has a place.
 
 </div>
 
