@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc6dc,50:e9b7f5,100:c5d5ff&height=190&section=header&text=XIAO%20LOUIE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBER%20SECURITY%20%E2%80%A2%20C%2FC%2B%2B%20%E2%80%A2%20SAKURA%20ENJOYER&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc6dc,50:e9b7f5,100:c5d5ff&height=190&section=header&text=KINOMOTO%20LOUIE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBER%20SECURITY%20%E2%80%A2%20C%2FC%2B%2B%20%E2%80%A2%20SAKURA%20ENJOYER&descAlignY=62&descSize=16" width="100%"/>
 
 <img src="https://i.pinimg.com/736x/91/8f/9b/918f9b203146872371b3cd207ed73698.jpg" width="190" alt="Sakura Kinomoto"/>
 
-# 🌸 Hey, I'm Xiao Louie!
+# 🌸 Hey, I'm Kinomoto Louie!
 
 ### 💗 Cyber Security • C/C++ Developer • Cardcaptor Sakura Enjoyer
 
@@ -17,7 +17,7 @@
 <img src="https://img.shields.io/badge/GitHub-EDORA--AGENT-e8a5c8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 <a href="https://codeforces.com/profile/Xiao_Louie">
-<img src="https://img.shields.io/badge/Codeforces-Xiao__Louie-bb9be8?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<img src="https://img.shields.io/badge/Codeforces-Kinomoto__Louie-bb9be8?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 <a href="https://app.hackthebox.com/users/3902808">
 <img src="https://img.shields.io/badge/Hack_The_Box-Profile-a5c7a5?style=for-the-badge&logo=hackthebox&logoColor=white"/>
@@ -42,13 +42,13 @@
 ╭──────────────────────────────────────╮
 │             PROFILE                  │
 ├──────────────────────────────────────┤
-│  Name       : Xiao Louie              │
+│  Name       : KINOMOTO Louie          │
 │  Alias      : EDORA-AGENT             │
 │  Language   : C / C++                 │
 │  Interests  : Cyber Security          │
 │               Competitive Programming │
 │               Linux & Technology      │
-│  Favorite   : Sakura Kinomoto 🌸      │
+│  Favorite   : Sakura Kinomoto 🌸     |
 │  Status     : Learning & Creating    │
 ╰──────────────────────────────────────╯
 ```
@@ -175,6 +175,6 @@
 
 **Thanks for visiting my profile! 💗**
 
-<sub>Made with love by Xiao Louie • EDORA Studio</sub>
+<sub>Made by Kinomoto Louie • EDORA Studio</sub>
 
 </div>
