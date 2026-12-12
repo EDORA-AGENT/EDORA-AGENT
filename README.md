@@ -1,11 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc6dc,50:e9b7f5,100:c5d5ff&height=190&section=header&text=XIAO%20LOUIE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBER%20SECURITY%20%E2%80%A2%20C%2FC%2B%2B%20%E2%80%A2%20SAKURA%20ENJOYER&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc6dc,50:e9b7f5,100:c5d5ff&height=190&section=header&text=KINOMOTO%20LOUIE&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CYBER%20SECURITY%20%E2%80%A2%20C%2FC%2B%2B%20%E2%80%A2%20SAKURA%20ENJOYER&descAlignY=62&descSize=16" width="100%"/>
 
 <img src="https://i.pinimg.com/736x/91/8f/9b/918f9b203146872371b3cd207ed73698.jpg" width="190" alt="Sakura Kinomoto"/>
 
-# 🌸 Hey, I'm Xiao Louie!
+# 🌸 Hey, I'm KINOMOTO Louie!
 
 ### 💗 Cyber Security • C/C++ Developer • Cardcaptor Sakura Enjoyer
 
