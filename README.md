@@ -5,7 +5,7 @@
 
 <img src="https://i.pinimg.com/736x/91/8f/9b/918f9b203146872371b3cd207ed73698.jpg" width="190" alt="Sakura Kinomoto"/>
 
-# 🌸 Hey, I'm KINOMOTO Louie!
+# 🌸 Hey, I'm Kinomoto Louie!
 
 ### 💗 Cyber Security • C/C++ Developer • Cardcaptor Sakura Enjoyer
 
